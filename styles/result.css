@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+.result-container{
+    height: 70vh;
+    width: 80vw;
+    background-color:black;
+    box-shadow: 0 0 20px gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 30px;
+}
+
+.image-container{
+    height: 90%;
+    width: 40%;
+    /* background-color: red; */
+    overflow: hidden;
+    border-radius: 24px;
+    box-shadow: 0 0 10px white;
+}
+.image-container img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.info-container{
+    height: 90%;
+    width: 50%;
+    background-color:black;
+    box-shadow: 0 0 10px whitesmoke;
+    border-radius: 24px;
+}
+
+.name-rating-div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 20px;
+    color: white;
+}
+
+#Rating{
+    font-size: 20px;
+    margin-right: 40px;
+}
+
+#plot{
+    padding: 0 12px;
+    margin-top: 5px;
+    font-size: 17px;
+    color:rgb(179, 174, 174);
+}
+
+.line{
+    height: 3px;
+    width: 90%;
+    margin: 0 20px;
+    background-color: gray;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.movie-info{
+    height: 300px;
+    width:90%;
+    /* background-color:yellow; */
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    font-size: 22px;
+    color:rgb(167, 160, 160);
+}
